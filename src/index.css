@@ -1,0 +1,29 @@
+@import '@fontsource/pacifico';
+@import '@fontsource/nunito';
+
+:root {
+  --navy:    #0A1628;
+  --navy2:   #112240;
+  --ocean:   #1A6B9A;
+  --sky:     #2E9CCA;
+  --mango:   #F5A623;
+  --coral:   #E8604C;
+  --sand:    #F8F4EE;
+  --white:   #FFFFFF;
+  --text:    #1A1A2E;
+  --muted:   #6B7280;
+  --border:  #E5E7EB;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: var(--white);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { font-family: 'Pacifico', cursive; font-weight: 400; }
