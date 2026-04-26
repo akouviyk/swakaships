@@ -1,0 +1,16 @@
+{
+  "name": "Swaka Ships",
+  "short_name": "Swaka Ships",
+  "description": "Shipping from the US mainland to the US Virgin Islands. STT · STX · STJ.",
+  "start_url": "/swakaships/",
+  "display": "standalone",
+  "background_color": "#0A1628",
+  "theme_color": "#0A1628",
+  "icons": [
+    {
+      "src": "/swakaships/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
