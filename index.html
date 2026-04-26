@@ -1,11 +1,131 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Swaka Ships — Easy, affordable shipping from the US mainland to the US Virgin Islands. STT, STX, STJ." />
-    <title>Swaka Ships | US to USVI Shipping</title>
+
+    <!-- PRIMARY SEO -->
+    <title>Swaka Ships | Shipping from the US to the US Virgin Islands</title>
+    <meta
+      name="description"
+      content="Swaka Ships is a licensed LLC shipping company that delivers packages, furniture, appliances, vehicles, and business cargo from the US mainland to St. Thomas, St. Croix, and St. John, USVI."
+    />
+    <meta
+      name="keywords"
+      content="shipping to US Virgin Islands, USVI shipping, ship to St Thomas, ship to St Croix, ship to St John, freight forwarding USVI, package delivery Virgin Islands, shipping from US to USVI, cargo shipping STT STX STJ, barrel shipping alternative Virgin Islands"
+    />
+    <meta name="author" content="Swaka Ships LLC" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://akouviyk.github.io/swakaships/" />
+
+    <!-- OPEN GRAPH (Facebook, WhatsApp, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://akouviyk.github.io/swakaships/" />
+    <meta property="og:title" content="Swaka Ships | Shipping from the US to the US Virgin Islands" />
+    <meta property="og:description" content="Easy, affordable shipping from the US mainland to St. Thomas, St. Croix, and St. John. Licensed LLC. No drama — just your stuff, right here." />
+    <meta property="og:image" content="https://akouviyk.github.io/swakaships/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Swaka Ships" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- TWITTER / X CARD -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Swaka Ships | Shipping from the US to the USVI" />
+    <meta name="twitter:description" content="Easy, affordable shipping from the US mainland to St. Thomas, St. Croix, and St. John. Licensed LLC." />
+    <meta name="twitter:image" content="https://akouviyk.github.io/swakaships/og-image.png" />
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- FAVICON & MANIFEST -->
+    <link rel="icon" type="image/svg+xml" href="/swakaships/favicon.svg" />
+    <link rel="manifest" href="/swakaships/site.webmanifest" />
+    <meta name="theme-color" content="#0A1628" />
+
+    <!-- STRUCTURED DATA — JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://akouviyk.github.io/swakaships/#business",
+            "name": "Swaka Ships",
+            "alternateName": "Swaka Ships LLC",
+            "description": "Swaka Ships is a licensed LLC that provides affordable shipping and freight forwarding services from the US mainland to the US Virgin Islands, including St. Thomas (STT), St. Croix (STX), and St. John (STJ).",
+            "url": "https://akouviyk.github.io/swakaships/",
+            "logo": "https://akouviyk.github.io/swakaships/favicon.svg",
+            "image": "https://akouviyk.github.io/swakaships/og-image.png",
+            "email": "hello@swakaships.com",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "VI",
+              "addressCountry": "US"
+            },
+            "areaServed": [
+              { "@type": "Place", "name": "St. Thomas, US Virgin Islands" },
+              { "@type": "Place", "name": "St. Croix, US Virgin Islands" },
+              { "@type": "Place", "name": "St. John, US Virgin Islands" }
+            ],
+            "serviceType": [
+              "Package Shipping", "Freight Forwarding", "Cargo Consolidation",
+              "Vehicle Shipping", "Business Cargo", "Furniture and Appliance Shipping"
+            ],
+            "openingHoursSpecification": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+              "opens": "08:00",
+              "closes": "18:00"
+            },
+            "sameAs": [
+              "https://www.facebook.com/swakaships",
+              "https://www.instagram.com/swakaships"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://akouviyk.github.io/swakaships/#website",
+            "url": "https://akouviyk.github.io/swakaships/",
+            "name": "Swaka Ships",
+            "description": "Shipping from the US mainland to the US Virgin Islands",
+            "publisher": { "@id": "https://akouviyk.github.io/swakaships/#business" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Which islands does Swaka Ships deliver to?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Swaka Ships delivers to all three major US Virgin Islands: St. Thomas (STT), St. Croix (STX), and St. John (STJ)." }
+              },
+              {
+                "@type": "Question",
+                "name": "How long does shipping from the US mainland to the USVI take?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Standard shipping typically takes 7–14 days. Express options are available for faster delivery." }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I ship Amazon packages to the US Virgin Islands through Swaka Ships?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can use the Swaka Ships mainland consolidation address as your shipping destination for Amazon or any US retailer. They will consolidate your packages and ship them to the USVI." }
+              },
+              {
+                "@type": "Question",
+                "name": "How much does it cost to ship to the US Virgin Islands?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Swaka Ships pricing starts at $45 for small boxes up to 20 lbs. Large cargo and furniture starts at $120. Business and bulk shipments are custom priced. Final pricing depends on weight, dimensions, and destination island." }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Swaka Ships a licensed company?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Swaka Ships is a licensed LLC fully compliant with US and USVI import and export regulations." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,0 +1,60 @@
+.whyus {
+  background: var(--navy);
+  padding: 7rem 2rem;
+}
+.whyus-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  text-align: center;
+}
+.whyus .section-label { color: var(--mango); }
+.whyus h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: var(--white);
+  margin-bottom: 0.75rem;
+}
+.whyus .section-sub {
+  font-size: 1.05rem;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 3.5rem;
+  font-weight: 600;
+  line-height: 1.75;
+}
+
+.whyus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.whyus-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 12px;
+  padding: 2rem 1.75rem;
+  text-align: left;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s;
+}
+.whyus-card:hover {
+  background: rgba(255,255,255,0.09);
+  border-color: rgba(46,156,202,0.4);
+  transform: translateY(-3px);
+}
+.whyus-icon {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+.whyus-card h3 {
+  font-size: 1rem;
+  color: var(--mango);
+  margin-bottom: 0.5rem;
+}
+.whyus-card p {
+  font-size: 0.9rem;
+  color: rgba(255,255,255,0.65);
+  line-height: 1.75;
+  font-weight: 600;
+}
+
+@media (max-width: 860px) { .whyus-grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 520px) { .whyus-grid { grid-template-columns: 1fr; } }

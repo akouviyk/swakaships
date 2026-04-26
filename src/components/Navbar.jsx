@@ -11,7 +11,7 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const links = ['How It Works', 'Services', 'Pricing', 'FAQ', 'Contact'];
+  const links = ['How It Works', 'Why Us', 'Services', 'Pricing', 'FAQ'];
 
   return (
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
